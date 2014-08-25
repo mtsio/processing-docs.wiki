@@ -97,7 +97,3 @@ DBN was originated by John Maeda, director of the Aesthetics + Computation Group
 
 
 This translation was created by Josh Nimoy.
-
-
-
-[[Category:Comparison]]
