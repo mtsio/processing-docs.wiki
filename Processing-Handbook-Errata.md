@@ -1,4 +1,4 @@
-This page lists known errors in the Second Edition of _Processing: A Programming Handbook for Visual Designers and Artists_ by Casey Reas and Ben Fry (December 2014, MIT Press). If you see an error, please add it to the Issues list here in the processing/processing-docs repository. Please include the page number and description. 
+This page lists known errors in the Second Edition of _Processing: A Programming Handbook for Visual Designers and Artists_ by Casey Reas and Ben Fry (December 2014, MIT Press). If you see an error, please add it to the [Issues](https://github.com/processing/processing-docs/issues) list here in the processing/processing-docs repository. Please include the page number and description. 
 
 p. 231 - Caption for Figure 18-1, the word "captures" should be singular
 
