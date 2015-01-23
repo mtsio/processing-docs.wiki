@@ -1,3 +1,5 @@
-There are no wiki pages here in the processing-docs repository.
+Please visit the [processing repository wiki](https://github.com/processing/processing/wiki) for the main Wiki pages for the Processing project.
 
-Please visit the [processing repository wiki](https://github.com/processing/processing/wiki).
+Right now, we have these pages here:
+
+
